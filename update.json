@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.0.7",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.0.8",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.7/app-release.apk",
-  "updateMessage": "Centered location header aur smooth in-app APK install update"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.8/app-release.apk",
+  "updateMessage": "Full-width Sehato header aur clean 2-row location layout"
 }
