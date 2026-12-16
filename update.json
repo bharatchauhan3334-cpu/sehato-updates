@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.0.8",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.0.9",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.8/app-release.apk",
-  "updateMessage": "Full-width Sehato header aur clean 2-row location layout"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.9/app-release.apk",
+  "updateMessage": "Smooth auto-resume APK installer aur clean Sehato header"
 }
