@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.0.10",
+  "latestVersionCode": 11,
+  "latestVersionName": "1.0.11",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.10/app-release.apk",
-  "updateMessage": "Bada aur sharp Sehato logo aur smooth OTA update"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.11/app-release.apk",
+  "updateMessage": "Hardened OTA auto-resume installer aur full-width Sehato header"
 }
