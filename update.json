@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 11,
-  "latestVersionName": "1.0.11",
+  "latestVersionCode": 12,
+  "latestVersionName": "1.0.12",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.11/app-release.apk",
-  "updateMessage": "Hardened OTA auto-resume installer aur full-width Sehato header"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.12/app-release.apk",
+  "updateMessage": "Compact WhatsApp button, clean category labels, aur smooth Home screen UI"
 }
