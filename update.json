@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.0.15",
+  "latestVersionCode": 19,
+  "latestVersionName": "1.1.0",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.15/app-release.apk",
-  "updateMessage": "Dynamic UPI Checkout fix, live home sections, aur pin-wise delivery support"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.1.0/app-release.apk",
+  "updateMessage": "2-step UPI checkout with payment screenshot upload and UTR verification"
 }
