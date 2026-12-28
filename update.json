@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 21,
-  "latestVersionName": "1.0.21",
+  "latestVersionCode": 22,
+  "latestVersionName": "1.0.22",
   "isUpdateActive": true,
   "forceUpdate": true,
-  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.21/app-release.apk",
-  "updateMessage": "Strict category filtering, live stock status sync, and Home Section updates"
+  "apkDownloadUrl": "https://github.com/bharatchauhan3334-cpu/sehato-updates/releases/download/v1.0.22/app-release.apk",
+  "updateMessage": "Same Salt Alternatives moved above MRP, removed Platform Fee & extra GST (Includes GST), and whole-rupee round figure pricing"
 }
